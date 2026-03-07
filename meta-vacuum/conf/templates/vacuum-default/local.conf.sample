@@ -4,7 +4,7 @@ ARCHIVER_MODE[src] = "original"
 COPYLEFT_LICENSE_INCLUDE = "*"
 
 # --- Machine and Distro ---
-MACHINE = "raspberrypi4-64"
+MACHINE ??= "qemux86-64"
 DISTRO = "vacuum-os"
 
 # Use directories outside the build folder for persistence

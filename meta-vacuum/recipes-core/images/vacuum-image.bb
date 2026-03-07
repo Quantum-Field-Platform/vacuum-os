@@ -15,6 +15,7 @@ IMAGE_INSTALL:append = " \
     mosquitto \
     python3 \
     python3-modules \
+    gdbserver \
     ${CORE_IMAGE_EXTRA_INSTALL} \
     example \
 "
