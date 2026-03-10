@@ -6,7 +6,7 @@ LICENSE = "CC-BY-NC-SA-4.0"
 inherit core-image
 
 # Add basic image features
-IMAGE_FEATURES:append = "ssh-server-openssh allow-root-login debug-tweaks"
+IMAGE_FEATURES:append = "ssh-server-openssh allow-root-login debug-tweaks splash"
 
 # Core packages to install
 IMAGE_INSTALL:append = " \
@@ -16,6 +16,7 @@ IMAGE_INSTALL:append = " \
     python3 \
     python3-modules \
     gdbserver \
+    psplash \
     ${CORE_IMAGE_EXTRA_INSTALL} \
     example \
 "
@@ -24,3 +25,14 @@ IMAGE_INSTALL:append = " \
 # This makes the image definition even more portable
 inherit extrausers
 EXTRA_USERS_PARAMS = "usermod -p '\$1\$/nuiFEJo\$8muXyzaYJ.11gQ5E47y5U1' root;"
+
+# Funzione per eliminare il blocco psplash dal filesystem finale
+zap_psplash_blocker() {
+    bbnote "VacuumOS: Final purge of psplash framebuffer blockers..."
+    rm -rf ${IMAGE_ROOTFS}${systemd_unitdir}/system/psplash-start.service.d
+    rm -rf ${IMAGE_ROOTFS}${libdir}/systemd/system/psplash-start.service.d
+    rm -rf ${IMAGE_ROOTFS}/usr/lib/systemd/system/psplash-start.service.d
+}
+
+# Inseriamo la funzione alla fine del processo di creazione rootfs
+ROOTFS_POSTPROCESS_COMMAND += "zap_psplash_blocker; "

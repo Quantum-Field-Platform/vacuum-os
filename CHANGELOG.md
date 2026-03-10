@@ -3,6 +3,16 @@
 
 All notable changes to **VacuumOS** will be documented in this file.
 
+## [1.0.2] - 2026-03-09
+
+### Added
+- **Splash Screen:** Added a splash screen with a progress bar to be displayed during the operating system's boot sequence.
+- **Scripts:** Added `make-image-header.sh` used for generate splash screen include file (psplash).
+
+### Known Issues
+- **Raspberry Pi 5 Ethernet:** In some cases the Ethernet link negotiation may fail during boot.  
+  If the device is not reachable over the network, unplug and reconnect the Ethernet cable to trigger a new link negotiation.
+
 ## [1.0.1] - 2026-03-07
 
 ### Added
