@@ -17,8 +17,19 @@ IMAGE_INSTALL:append = " \
     python3-modules \
     gdbserver \
     psplash \
+    nano \
+    ldd \
+    spdlog \
+    nlohmann-json \
+    poco \
     ${CORE_IMAGE_EXTRA_INSTALL} \
-    example \
+    photon \
+"
+
+TOOLCHAIN_TARGET_TASK:append = " \
+    spdlog-dev \
+    nlohmann-json-dev \
+    poco-dev \
 "
 
 # We can also handle the root password here instead of local.conf

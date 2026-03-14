@@ -48,7 +48,7 @@ export MACHINE=$TARGET_MACHINE
 PROJECT_ROOT=$(pwd)
 
 echo "Updating submodules..."
-git submodule update --init --recursive --progress
+git submodule update --init --recursive --remote --progress
 
 # 5. Set the template path (MUST be absolute)
 export TEMPLATECONF="${PROJECT_ROOT}/meta-vacuum/conf/templates/vacuum-default"

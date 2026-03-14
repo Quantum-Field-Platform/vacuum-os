@@ -3,6 +3,12 @@
 
 All notable changes to **VacuumOS** will be documented in this file.
 
+## [1.0.3] - 2026-03-14
+
+### Added
+- **Quantum Library v.1.0.0:** Integrated the foundational C++ shared library for the platform. It provides the core architectural building blocks, including the Server abstract base classes, a reactive JSON configuration engine, and the SystemInfo hardware abstraction layer. This library serves as the shared backbone for all future Quantum Field Platform applications.
+- **Photon (beta):** Deployed the first devel implementation of the HTTPS REST Gateway.
+
 ## [1.0.2] - 2026-03-09
 
 ### Added
