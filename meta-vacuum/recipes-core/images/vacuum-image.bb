@@ -22,6 +22,7 @@ IMAGE_INSTALL:append = " \
     spdlog \
     nlohmann-json \
     poco \
+    libxcrypt \
     ${CORE_IMAGE_EXTRA_INSTALL} \
     photon \
 "

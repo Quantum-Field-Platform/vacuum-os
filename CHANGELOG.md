@@ -3,6 +3,16 @@
 
 All notable changes to **VacuumOS** will be documented in this file.
 
+## [1.0.4] - 2026-03-20
+
+### Added
+- **Photon v.1.0.0:** Production-ready implementation of the HTTPS REST Gateway.
+- **Systemd Integration:** Added api-rest-photon.service to manage the Photon lifecycle. The service automatically initializes the REST API server at boot using the dedicated settings.json configuration.
+- **Nginx Reverse Proxy:** Integrated Nginx configuration as a front-end proxy for Photon, including SSL termination and /api/ endpoint routing.
+
+### Changed
+- **Quantum Library v.1.0.2:** Updated the foundational C++ library. This version includes stability improvements for the reactive JSON engine and enhanced abstract interfaces for derived platform applications.
+
 ## [1.0.3] - 2026-03-14
 
 ### Added

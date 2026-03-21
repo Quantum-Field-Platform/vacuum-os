@@ -1,0 +1,11 @@
+[Unit]
+Description=Photon HTTPS API REST Server Service
+After=network.target nginx.service
+
+[Service]
+ExecStart=/usr/bin/photon /etc/photon/api-rest/settings.json
+Restart=always
+User=root
+
+[Install]
+WantedBy=multi-user.target
